@@ -8,11 +8,11 @@
 import platform
 
 if (operating_system := platform.system()) == 'Windows':
-    print(operating_system)
+    print('OS: Windows')
 elif operating_system == 'Linux':
-    print(operating_system)
+    print('OS: Linux')
 elif operating_system == 'Darwin':
-    print(operating_system)
+    print('OS: Mac')
 else:
     print('Unknown')
 ```
